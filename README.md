@@ -1,1 +1,1 @@
-[![Watch the video](path/to/your/animated-thumbnail.gif)](https://youtu.be/tDJDObLw0pw)
+[![Watch the video](https://img.youtube.com/vi/tDJDObLw0pw/maxresdefault.jpg)](https://youtu.be/tDJDObLw0pw)
